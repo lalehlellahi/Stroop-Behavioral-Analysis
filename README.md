@@ -98,9 +98,9 @@ Stroop-Behavioral-Analysis/
 │
 ├── README.md
 ├── Stroop_Behavioral_Analysis.py
+├── Dataset Description.txt
+├── requirements.txt
 ├── stroop_participant_results.csv
 ├── stroop_rt_effect_distribution.png
 ├── accuracy_comparison.png
 └── reaction_time_comparison.png
-├── Dataset Description.txt
-├── requirements.txt
