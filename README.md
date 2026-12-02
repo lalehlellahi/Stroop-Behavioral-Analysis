@@ -96,4 +96,5 @@ Stroop-Behavioral-Analysis/
 ├── stroop_rt_effect_distribution.png
 ├── accuracy_comparison.png
 └── reaction_time_comparison.png
-
+├── Dataset Description.txt
+├── requirements.txt
