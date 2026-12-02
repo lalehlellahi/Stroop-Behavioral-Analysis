@@ -85,12 +85,13 @@ A paired-samples t-test showed that the difference in accuracy was not statistic
 - SciPy
 - Matplotlib
 
-- ## How to Run
+## How to Run
 
 1. Install the required Python packages:
 
 ```bash
 pip install -r requirements.txt
+
 
 ## Repository Structure
 
