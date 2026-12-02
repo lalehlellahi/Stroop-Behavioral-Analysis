@@ -87,15 +87,13 @@ A paired-samples t-test showed that the difference in accuracy was not statistic
 
 ## How to Run
 
-1. Install the required Python packages:
-
-```bash
-pip install -r requirements.txt
-
+1. Install the required Python packages: `pip install -r requirements.txt`
+2. Place the behavioral CSV files (`S1.csv`–`S21.csv`) in a `data/` folder.
+3. Update the `folder` path in `Stroop_Behavioral_Analysis.py` to point to the `data/` folder.
+4. Run the Python script.
 
 ## Repository Structure
 
-```text
 Stroop-Behavioral-Analysis/
 │
 ├── README.md
