@@ -24,7 +24,8 @@ import matplotlib.pyplot as plt
 #%% DATA PATH
 
 # Replace this placeholder with the path to the behavioral dataset.
-folder = r"C:/Users/laleh/Downloads/fNIRS-EEG_Stroop/fNIRS-EEG_Stroop/Raw Data/Raw Behavioral Data/Raw Behavioral Data In csv/Raw Behavioral Data In csv"
+project_folder = os.path.dirname(os.path.abspath(__file__))
+folder = os.path.join(project_folder, "data")
 
 # Get all participant CSV files.
 files = [f for f in os.listdir(folder)
