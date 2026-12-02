@@ -37,6 +37,10 @@ Accuracy was calculated as the percentage of correct responses.
 
 Reaction time was calculated as the mean response time across the 32 stimuli.
 
+RT values were analyzed as provided in the raw dataset.
+
+The dataset description does not specify how zero RT values should be interpreted.
+
 The Stroop RT Effect was calculated as:
 
 **Inconsistent RT − Neutral RT**
