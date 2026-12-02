@@ -7,10 +7,10 @@ This project analyzes behavioral data from a Stroop task, focusing on reaction t
 ## Dataset
 The behavioral data are stored in CSV files. Each file contains a 4 × 32 array representing 32 Neutral and 32 Inconsistent stimuli.
 
-- Row 1: Accuracy for Neutral stimuli
-- Row 2: Reaction time for Neutral stimuli
-- Row 3: Accuracy for Inconsistent stimuli
-- Row 4: Reaction time for Inconsistent stimuli
+- Row 0 (`iloc[0]`): Accuracy for Neutral stimuli
+- Row 1 (`iloc[1]`): Reaction time for Neutral stimuli
+- Row 2 (`iloc[2]`): Accuracy for Inconsistent stimuli
+- Row 3 (`iloc[3]`): Reaction time for Inconsistent stimuli
 
 Accuracy coding:
 - 1 = Correct
